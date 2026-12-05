@@ -1,0 +1,757 @@
+/* =========================================================
+   CÁT BÀ GLOW HOTEL - MAIN & RESPONSIVE STYLESHEET (css/main.css)
+   Tối ưu linh hoạt cho cả Điện thoại, Tablet & Laptop/PC
+   ========================================================= */
+:root {
+    --primary-orange: #ff8c00;
+    --primary-orange-hover: #e07b00;
+    --dark-bg: #1e2229;
+    --light-bg: #f8f9fa;
+    --text-dark: #212529;
+    --text-muted: #6c757d;
+    --shadow-sm: 0 4px 15px rgba(0, 0, 0, 0.06);
+    --shadow-md: 0 10px 30px rgba(0, 0, 0, 0.1);
+}
+
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+    font-size: 16px;
+    -webkit-text-size-adjust: 100%;
+}
+
+body {
+    font-family: 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+    background-color: var(--light-bg);
+    color: var(--text-dark);
+    overflow-x: clip;
+    width: 100%;
+    margin: 0;
+}
+
+img,
+iframe,
+video {
+    max-width: 100%;
+}
+
+/* --- FLUID TYPOGRAPHY --- */
+.section-heading {
+    font-size: clamp(1.25rem, 2.3vw, 1.85rem);
+    line-height: 1.35;
+    word-wrap: break-word;
+}
+
+.sub-section-heading {
+    font-size: clamp(1.1rem, 1.9vw, 1.55rem);
+    line-height: 1.35;
+}
+
+/* --- NAVBAR --- */
+.navbar {
+    background-color: var(--dark-bg) !important;
+    box-shadow: 0 2px 12px rgba(0, 0, 0, 0.18);
+    position: sticky;
+    top: 0;
+    z-index: 1030;
+}
+
+.navbar-brand {
+    letter-spacing: 1.2px;
+    color: #fff !important;
+    font-size: clamp(1.1rem, 1.6vw, 1.45rem) !important;
+    white-space: nowrap;
+    transition: color 0.25s ease;
+}
+
+.navbar-brand:hover {
+    color: var(--primary-orange) !important;
+}
+
+.navbar-nav .nav-link {
+    color: rgba(255, 255, 255, 0.9) !important;
+    font-size: clamp(0.8rem, 0.9vw, 0.9rem);
+    padding: 0.55rem clamp(0.45rem, 0.8vw, 0.85rem) !important;
+    white-space: nowrap;
+    transition: color 0.25s ease;
+}
+
+.navbar-nav .nav-link:hover,
+.navbar-nav .nav-link.active {
+    color: var(--primary-orange) !important;
+}
+
+.dropdown-menu {
+    border: none;
+    border-radius: 10px;
+    box-shadow: 0 10px 28px rgba(0, 0, 0, 0.14);
+    padding: 0.45rem 0;
+}
+
+.dropdown-item {
+    font-size: 0.85rem;
+    white-space: normal;
+    transition: all 0.2s ease;
+}
+
+.dropdown-item:hover {
+    background-color: #fff6eb;
+    color: var(--primary-orange) !important;
+    padding-left: 1.2rem;
+}
+
+/* --- HERO BANNER --- */
+.hero-carousel .carousel-item {
+    height: clamp(350px, 68vh, 680px);
+    position: relative;
+}
+
+.hero-carousel .carousel-item img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    filter: brightness(0.66);
+}
+
+.hero-caption {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    text-align: center;
+    color: #fff;
+    width: 92%;
+    max-width: 820px;
+    z-index: 2;
+    padding: 0 10px;
+}
+
+.hero-caption h1 {
+    font-size: clamp(1.5rem, 4.2vw, 3.2rem);
+    font-weight: 800;
+    letter-spacing: 1.5px;
+    text-shadow: 0 4px 18px rgba(0, 0, 0, 0.45);
+}
+
+.hero-caption p {
+    font-size: clamp(0.92rem, 1.6vw, 1.2rem);
+    text-shadow: 0 2px 10px rgba(0, 0, 0, 0.45);
+}
+
+.hero-cta-btn {
+    background-color: var(--primary-orange);
+    border-radius: 8px;
+    font-size: clamp(0.9rem, 1.2vw, 1.1rem);
+    padding: clamp(10px, 1.2vw, 14px) clamp(20px, 2.4vw, 32px);
+}
+
+/* --- ROOM & COMBO CARDS --- */
+.room-card {
+    display: flex;
+    flex-direction: column;
+    text-decoration: none;
+    background: #fff;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: var(--shadow-sm);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    height: 100%;
+}
+
+.room-card:hover {
+    transform: translateY(-6px);
+    box-shadow: var(--shadow-md);
+}
+
+.room-img-wrapper {
+    position: relative;
+    height: clamp(210px, 22vw, 265px);
+    overflow: hidden;
+    background-color: #f4f6f9;
+}
+
+.room-img-wrapper img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.45s ease;
+}
+
+.room-img-wrapper.poster-fit img {
+    object-fit: contain;
+    padding: 6px;
+}
+
+.room-card:hover .room-img-wrapper img {
+    transform: scale(1.04);
+}
+
+.room-overlay-bottom {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    padding: 9px 14px;
+    background: linear-gradient(transparent, rgba(0, 0, 0, 0.74));
+    color: #fff;
+    font-size: 0.84rem;
+    font-weight: 600;
+}
+
+.room-hover-action {
+    position: absolute;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.35);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    opacity: 0;
+    transition: opacity 0.3s ease;
+}
+
+.room-card:hover .room-hover-action {
+    opacity: 1;
+}
+
+.btn-room-book {
+    background-color: var(--primary-orange);
+    color: #fff;
+    padding: 10px 20px;
+    border-radius: 6px;
+    font-weight: 700;
+    font-size: 0.85rem;
+    letter-spacing: 0.5px;
+}
+
+.room-info {
+    padding: 16px 18px;
+    text-align: center;
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.room-title {
+    color: var(--text-dark);
+    font-weight: 800;
+    font-size: clamp(1rem, 1.3vw, 1.15rem);
+    margin-bottom: 6px;
+}
+
+.room-bed-type {
+    color: var(--text-muted);
+    font-size: 0.88rem;
+    margin-bottom: 0;
+}
+
+/* --- TOUR, DETAIL & GALLERY CAROUSELS (HIỂN THỊ TRỌN VẸN 100% ẢNH) --- */
+.tour-carousel .carousel-item img {
+    width: 100%;
+    height: clamp(240px, 34vw, 405px);
+    object-fit: contain;
+    background-color: #f4f6f9;
+    cursor: zoom-in;
+}
+
+.detail-carousel-img {
+    width: 100%;
+    height: clamp(240px, 36vw, 430px);
+    object-fit: contain;
+    background-color: #f4f6f9;
+    border: 1px solid #eceff3;
+    border-radius: 10px;
+    cursor: zoom-in;
+}
+
+.hotel-gallery-img {
+    width: 100%;
+    height: clamp(230px, 30vw, 380px);
+    object-fit: contain;
+    background-color: #f4f6f9;
+    border: 1px solid #eceff3;
+    border-radius: 10px;
+    padding: 6px;
+    cursor: zoom-in;
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.hotel-gallery-img:hover {
+    transform: scale(1.015);
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.08);
+}
+
+.full-poster-img {
+    width: 100%;
+    height: auto;
+    max-height: clamp(320px, 54vh, 540px);
+    object-fit: contain;
+    background-color: #f4f6f9;
+    border: 1px solid #eceff3;
+    border-radius: 14px;
+    cursor: zoom-in;
+}
+
+.cross-sell-room-img {
+    width: 100%;
+    height: clamp(220px, 28vw, 340px);
+    object-fit: contain;
+    background-color: #f4f6f9;
+    border: 1px solid #eceff3;
+    border-radius: 10px;
+    cursor: zoom-in;
+}
+
+/* --- VIDEO REEL RESPONSIVE WRAPPER --- */
+.reel-embed-wrapper {
+    width: 100%;
+    max-width: 315px;
+    margin: 0 auto;
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+.reel-embed-wrapper iframe {
+    width: 100%;
+    height: clamp(440px, 62vw, 560px);
+    border: none;
+    display: block;
+}
+
+/* --- IMAGE LIGHTBOX MODAL --- */
+.image-lightbox-overlay {
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.88);
+    display: none;
+    align-items: center;
+    justify-content: center;
+    z-index: 2000;
+    padding: 16px;
+    cursor: zoom-out;
+}
+
+.image-lightbox-overlay.show {
+    display: flex;
+}
+
+.image-lightbox-overlay img {
+    max-width: 95vw;
+    max-height: 90vh;
+    object-fit: contain;
+    border-radius: 10px;
+    box-shadow: 0 12px 40px rgba(0, 0, 0, 0.5);
+}
+
+.image-lightbox-close {
+    position: fixed;
+    top: 14px;
+    right: 18px;
+    background: rgba(255, 255, 255, 0.2);
+    color: #fff;
+    border: none;
+    width: 42px;
+    height: 42px;
+    border-radius: 50%;
+    font-size: 1.5rem;
+    line-height: 1;
+    cursor: pointer;
+}
+
+/* --- ROOM & COMBO THUMBNAIL STRIP --- */
+.custom-thumb-indicators {
+    display: flex;
+    gap: 8px;
+    overflow-x: auto;
+    padding-bottom: 6px;
+    -webkit-overflow-scrolling: touch;
+    scrollbar-width: thin;
+}
+
+.custom-thumb-indicators img {
+    width: clamp(58px, 6vw, 76px);
+    height: clamp(44px, 4.5vw, 56px);
+    object-fit: cover;
+    cursor: pointer;
+    opacity: 0.58;
+    border: 2px solid transparent;
+    transition: all 0.2s ease;
+    flex-shrink: 0;
+}
+
+.custom-thumb-indicators img:hover,
+.custom-thumb-indicators img.active {
+    opacity: 1;
+    border-color: var(--primary-orange);
+}
+
+/* --- SERVICE CARDS --- */
+.tour-card {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.tour-card:hover {
+    transform: translateY(-5px);
+}
+
+.service-img-container {
+    position: relative;
+    overflow: hidden;
+    background-color: #f4f6f9;
+}
+
+.service-overlay {
+    position: absolute;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.45);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    opacity: 0;
+    text-decoration: none;
+    transition: opacity 0.3s ease;
+}
+
+.service-img-container:hover .service-overlay {
+    opacity: 1;
+}
+
+.btn-outline-custom {
+    color: #fff;
+    border: 2px solid #fff;
+    background: rgba(255, 140, 0, 0.85);
+}
+
+.btn-outline-custom:hover {
+    background: var(--primary-orange);
+    color: #fff;
+}
+
+/* --- FLOATING CONTACT BUTTONS --- */
+.floating-contact-buttons {
+    position: fixed;
+    right: 20px;
+    bottom: 90px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    z-index: 1040;
+}
+
+.floating-btn {
+    width: 46px;
+    height: 46px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #fff !important;
+    font-size: 1.15rem;
+    text-decoration: none;
+    box-shadow: 0 4px 14px rgba(0, 0, 0, 0.24);
+    transition: transform 0.25s ease;
+    cursor: pointer;
+}
+
+.floating-btn:hover {
+    transform: scale(1.1);
+}
+
+.btn-phone {
+    background-color: #28a745;
+}
+
+.btn-fb {
+    background-color: #1877f2;
+}
+
+.btn-tiktok {
+    background-color: #111111;
+}
+
+/* --- LIVE CHAT WIDGET --- */
+.chat-toggle-btn {
+    position: fixed;
+    right: 20px;
+    bottom: 22px;
+    width: 52px;
+    height: 52px;
+    border-radius: 50%;
+    background: linear-gradient(135deg, #ff8c00, #ff5e00);
+    color: #fff;
+    border: none;
+    font-size: 1.4rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 6px 20px rgba(255, 140, 0, 0.45);
+    cursor: pointer;
+    z-index: 1050;
+    transition: transform 0.25s ease;
+}
+
+.chat-toggle-btn:hover {
+    transform: scale(1.08);
+}
+
+.chat-unread-badge {
+    position: absolute;
+    top: -4px;
+    right: -4px;
+    background-color: #dc3545;
+    color: #fff;
+    font-size: 0.72rem;
+    font-weight: 700;
+    min-width: 20px;
+    height: 20px;
+    border-radius: 50%;
+    display: none;
+    align-items: center;
+    justify-content: center;
+    border: 2px solid #fff;
+}
+
+.chat-box {
+    position: fixed;
+    right: 20px;
+    bottom: 86px;
+    width: 350px;
+    max-width: calc(100vw - 24px);
+    height: 450px;
+    max-height: calc(100vh - 110px);
+    background: #fff;
+    border-radius: 16px;
+    box-shadow: 0 12px 36px rgba(0, 0, 0, 0.22);
+    display: none;
+    flex-direction: column;
+    overflow: hidden;
+    z-index: 1060;
+    border: 1px solid rgba(0, 0, 0, 0.08);
+}
+
+.chat-header {
+    background: linear-gradient(135deg, #ff8c00, #e67300);
+    color: #fff;
+    padding: 12px 16px;
+    font-weight: 700;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.chat-header-info {
+    display: flex;
+    flex-direction: column;
+}
+
+.chat-header-sub {
+    font-size: 0.74rem;
+    font-weight: 400;
+    opacity: 0.92;
+}
+
+.close-chat {
+    background: transparent;
+    border: none;
+    color: #fff;
+    font-size: 1.5rem;
+    line-height: 1;
+    cursor: pointer;
+    padding: 0 4px;
+}
+
+.chat-guest-bar {
+    background-color: #fff8ef;
+    padding: 8px 12px;
+    border-bottom: 1px solid #ffe4c4;
+    display: flex;
+    gap: 6px;
+    align-items: center;
+    font-size: 0.8rem;
+}
+
+.chat-guest-bar input {
+    border: 1px solid #ffd199;
+    border-radius: 6px;
+    padding: 5px 8px;
+    font-size: 0.82rem;
+    flex: 1;
+    min-width: 0;
+    outline: none;
+}
+
+.chat-guest-bar button {
+    background-color: var(--primary-orange);
+    color: #fff;
+    border: none;
+    border-radius: 6px;
+    padding: 5px 10px;
+    font-size: 0.78rem;
+    font-weight: 600;
+    cursor: pointer;
+    white-space: nowrap;
+}
+
+.chat-body {
+    flex: 1;
+    padding: 14px;
+    overflow-y: auto;
+    background-color: #f4f6f9;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.message {
+    max-width: 84%;
+    padding: 9px 13px;
+    border-radius: 14px;
+    font-size: 0.9rem;
+    line-height: 1.45;
+    word-wrap: break-word;
+    position: relative;
+}
+
+.message-time {
+    display: block;
+    font-size: 0.68rem;
+    opacity: 0.7;
+    margin-top: 3px;
+}
+
+.bot-message {
+    background-color: #ffffff;
+    color: #212529;
+    align-self: flex-start;
+    border-bottom-left-radius: 4px;
+    box-shadow: 0 1px 4px rgba(0, 0, 0, 0.08);
+}
+
+.user-message {
+    background-color: var(--primary-orange);
+    color: #ffffff;
+    align-self: flex-end;
+    border-bottom-right-radius: 4px;
+    box-shadow: 0 1px 4px rgba(255, 140, 0, 0.25);
+}
+
+.chat-input-area {
+    padding: 10px 12px;
+    background: #fff;
+    border-top: 1px solid #e9ecef;
+    display: flex;
+    gap: 8px;
+}
+
+.chat-input-area input {
+    flex: 1;
+    min-width: 0;
+    border: 1px solid #dee2e6;
+    border-radius: 20px;
+    padding: 8px 14px;
+    font-size: 0.9rem;
+    outline: none;
+}
+
+.chat-input-area input:focus {
+    border-color: var(--primary-orange);
+}
+
+.chat-input-area button {
+    width: 38px;
+    height: 38px;
+    flex-shrink: 0;
+    border-radius: 50%;
+    border: none;
+    background-color: var(--primary-orange);
+    color: #fff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+}
+
+.chat-input-area button:hover {
+    background-color: var(--primary-orange-hover);
+}
+
+/* --- RESPONSIVE BREAKPOINTS --- */
+@media (max-width: 991.98px) {
+    .navbar-collapse {
+        background-color: #252a33;
+        padding: 12px 14px;
+        border-radius: 10px;
+        margin-top: 10px;
+        max-height: 75vh;
+        overflow-y: auto;
+    }
+
+    .navbar-nav .nav-link {
+        padding: 0.65rem 0.5rem !important;
+        border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+    }
+
+    .navbar-collapse .dropdown-menu {
+        background-color: #2f3540;
+        box-shadow: none;
+        margin-top: 4px !important;
+        margin-bottom: 8px;
+    }
+
+    .navbar-collapse .dropdown-item {
+        color: rgba(255, 255, 255, 0.9) !important;
+        padding-top: 0.55rem !important;
+        padding-bottom: 0.55rem !important;
+    }
+
+    .navbar-collapse .dropdown-item.text-danger {
+        color: #ff9f43 !important;
+    }
+
+    .navbar-collapse .dropdown-item:hover {
+        background-color: rgba(255, 140, 0, 0.16);
+        color: var(--primary-orange) !important;
+    }
+}
+
+@media (max-width: 575.98px) {
+    .floating-contact-buttons {
+        right: 12px;
+        bottom: 78px;
+        gap: 8px;
+    }
+
+    .floating-btn {
+        width: 42px;
+        height: 42px;
+        font-size: 1.05rem;
+    }
+
+    .chat-toggle-btn {
+        right: 12px;
+        bottom: 16px;
+        width: 48px;
+        height: 48px;
+        font-size: 1.3rem;
+    }
+
+    .chat-box {
+        left: 10px;
+        right: 10px;
+        bottom: 74px;
+        width: auto;
+        max-width: none;
+        height: 66vh;
+        max-height: calc(100vh - 96px);
+    }
+
+    .hotel-gallery-img {
+        height: 270px;
+    }
+}

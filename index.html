@@ -1,0 +1,497 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cát Bà Glow Hotel - Khách Sạn & Tour Vịnh Lan Hạ</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" />
+    <link rel="stylesheet" href="./css/main.css">
+</head>
+
+<body class="bg-light">
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark py-2 py-lg-3">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="index.html">CÁT BÀ GLOW</a>
+            <button class="navbar-toggler shadow-none border-0" type="button" data-bs-toggle="collapse"
+                data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto text-uppercase fw-bold">
+                    <li class="nav-item"><a class="nav-link active" href="index.html">Trang chủ</a></li>
+
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" id="roomDropdown" role="button"
+                            data-bs-toggle="dropdown" aria-expanded="false">
+                            PHÒNG
+                        </a>
+                        <ul class="dropdown-menu shadow border-0 mt-2" aria-labelledby="roomDropdown">
+                            <li><a class="dropdown-item py-2 fw-bold text-dark" href="deluxecobancong.html">DELUXE CÓ BAN CÔNG</a></li>
+                            <li><a class="dropdown-item py-2 fw-bold text-dark" href="deluxegiadinh.html">DELUXE GIA ĐÌNH</a></li>
+                            <li><a class="dropdown-item py-2 fw-bold text-dark" href="tieuchuangiadinh.html">PHÒNG TIÊU CHUẨN GIA ĐÌNH LỚN</a></li>
+                        </ul>
+                    </li>
+
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" id="tourDropdown" role="button"
+                            data-bs-toggle="dropdown" aria-expanded="false">
+                            TOUR
+                        </a>
+                        <ul class="dropdown-menu shadow border-0 mt-2" aria-labelledby="tourDropdown">
+                            <li><a class="dropdown-item py-2 fw-bold text-dark" href="tausat.html">TOUR TÀU SẮT 48 CHỖ</a></li>
+                            <li><a class="dropdown-item py-2 fw-bold text-dark" href="tau3sao.html">TOUR TÀU 3 SAO</a></li>
+                            <li><a class="dropdown-item py-2 fw-bold text-dark" href="taucano.html">TOUR TÀU CANO</a></li>
+                            <li><a class="dropdown-item py-2 fw-bold text-dark" href="tauduthuyen.html">TOUR DU THUYỀN</a></li>
+                        </ul>
+                    </li>
+
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" id="promoDropdown" role="button"
+                            data-bs-toggle="dropdown" aria-expanded="false">
+                            TOUR ƯU ĐÃI
+                        </a>
+                        <ul class="dropdown-menu shadow border-0 mt-2" aria-labelledby="promoDropdown">
+                            <li><a class="dropdown-item py-2 fw-bold text-danger" href="2ngaycombo3.html">Tour 2N1Đ - Combo 3 Đặc Biệt (1.299K)</a></li>
+                            <li><a class="dropdown-item py-2 fw-bold text-dark" href="2ngaycombo2.html">Tour 2N1Đ - Combo 2 (999K)</a></li>
+                            <li><a class="dropdown-item py-2 fw-bold text-dark" href="2ngaycombo1.html">Tour 2N1Đ - Combo 1 (799K)</a></li>
+                            <li><hr class="dropdown-divider"></li>
+                            <li><a class="dropdown-item py-2 fw-bold text-danger" href="3ngaycombo3.html">Tour 3N2Đ - Combo 3 Đặc Biệt (1.499K)</a></li>
+                            <li><a class="dropdown-item py-2 fw-bold text-dark" href="3ngaycombo2.html">Tour 3N2Đ - Combo 2 (1.199K)</a></li>
+                            <li><a class="dropdown-item py-2 fw-bold text-dark" href="3ngaycombo1.html">Tour 3N2Đ - Combo 1 (999K)</a></li>
+                        </ul>
+                    </li>
+
+                    <li class="nav-item"><a class="nav-link" href="thuexe.html">THUÊ XE</a></li>
+
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" id="accountDropdown" role="button"
+                            data-bs-toggle="dropdown" aria-expanded="false">
+                            Tài khoản
+                        </a>
+                        <ul id="accountDropdownMenu" class="dropdown-menu dropdown-menu-end shadow border-0 mt-2"
+                            aria-labelledby="accountDropdown">
+                            <li>
+                                <a class="dropdown-item py-2 fw-bold text-dark" href="login.html">
+                                    <i class="fa-solid fa-right-to-bracket text-primary me-2"></i> Đăng nhập
+                                </a>
+                            </li>
+                            <li>
+                                <a class="dropdown-item py-2 fw-bold text-dark" href="register.html">
+                                    <i class="fa-solid fa-user-plus text-success me-2"></i> Đăng ký
+                                </a>
+                            </li>
+                            <li><hr class="dropdown-divider"></li>
+                            <li>
+                                <a class="dropdown-item py-2 fw-bold text-warning" href="admin.html">
+                                    <i class="fa-solid fa-headset me-2"></i> Quản trị (Admin)
+                                </a>
+                            </li>
+                        </ul>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <div id="heroCarousel" class="carousel slide hero-carousel" data-bs-ride="carousel">
+        <div class="carousel-inner">
+            <div class="carousel-item active">
+                <img src="./img/bia1.jpg" alt="Cát Bà Glow Hotel">
+                <div class="hero-caption">
+                    <h1 class="text-uppercase mb-2 mb-md-3">CÁT BÀ GLOW HOTEL</h1>
+                    <p class="mb-3 mb-md-4">Nghỉ dưỡng đẳng cấp &amp; Trải nghiệm trọn vẹn vẻ đẹp Vịnh Lan Hạ</p>
+                    <a href="#phong-nghi" class="btn text-white fw-bold shadow hero-cta-btn">
+                        KHÁM PHÁ NGAY
+                    </a>
+                </div>
+            </div>
+            <div class="carousel-item">
+                <img src="./img/bia2.jpg" alt="Tour Vịnh Lan Hạ">
+                <div class="hero-caption">
+                    <h1 class="text-uppercase mb-2 mb-md-3">TOUR VỊNH LAN HẠ</h1>
+                    <p class="mb-3 mb-md-4">Tàu 3 sao, Du thuyền 99 chỗ, Cano siêu tốc &amp; Combo nghỉ dưỡng tiết kiệm</p>
+                    <a href="#tour-vinh" class="btn text-white fw-bold shadow hero-cta-btn">
+                        XEM LỊCH TRÌNH TOUR
+                    </a>
+                </div>
+            </div>
+            <div class="carousel-item">
+                <img src="./img/Hoang-hon-Cat-Ba.jpg" alt="Hoàng hôn Cát Bà">
+                <div class="hero-caption">
+                    <h1 class="text-uppercase mb-2 mb-md-3">COMBO DU LỊCH TRỌN GÓI</h1>
+                    <p class="mb-3 mb-md-4">Combo 2N1Đ &amp; 3N2Đ chỉ từ 799K/người — Bao gồm phòng, ăn uống &amp; tour vịnh</p>
+                    <a href="#tour-uu-dai" class="btn text-white fw-bold shadow hero-cta-btn">
+                        NHẬN ƯU ĐÃI
+                    </a>
+                </div>
+            </div>
+        </div>
+        <button class="carousel-control-prev" type="button" data-bs-target="#heroCarousel" data-bs-slide="prev">
+            <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+        </button>
+        <button class="carousel-control-next" type="button" data-bs-target="#heroCarousel" data-bs-slide="next">
+            <span class="carousel-control-next-icon" aria-hidden="true"></span>
+        </button>
+    </div>
+
+    <section class="container my-4 my-md-5 px-3" id="phong-nghi">
+        <div class="text-center mb-4 mb-md-5">
+            <h2 class="fw-bold text-uppercase section-heading" style="letter-spacing: 1px;">Hệ Thống Phòng Nghỉ</h2>
+            <div style="width: 80px; height: 3px; background-color: #ff8c00; margin: 0 auto;"></div>
+            <p class="text-muted mt-3">Không gian lưu trú ấm cúng, sang trọng ngay trung tâm thị trấn Cát Bà</p>
+        </div>
+        <div class="row g-3 g-md-4">
+            <div class="col-12 col-sm-6 col-md-4">
+                <a href="deluxecobancong.html" class="room-card">
+                    <div class="room-img-wrapper">
+                        <img src="./img/Delexu có ban công/z7760883397378_dfd09098bd2546b723388114aed0c48a.jpg" alt="Deluxe Có Ban Công">
+                        <div class="room-overlay-bottom"><span><i class="fa-solid fa-mountain-sun"></i> 30m² • View Núi</span></div>
+                        <div class="room-hover-action"><span class="btn-room-book">XEM CHI TIẾT</span></div>
+                    </div>
+                    <div class="room-info">
+                        <h4 class="room-title">DELUXE CÓ BAN CÔNG</h4>
+                        <p class="room-bed-type">2 Giường đôi lớn • Ban công thoáng mát</p>
+                    </div>
+                </a>
+            </div>
+            <div class="col-12 col-sm-6 col-md-4">
+                <a href="deluxegiadinh.html" class="room-card">
+                    <div class="room-img-wrapper">
+                        <img src="./img/Phòng Deluxe Gia đình/deluxegiadinh.jpg" alt="Deluxe Gia Đình">
+                        <div class="room-overlay-bottom"><span><i class="fa-solid fa-bed"></i> 25m² • 2 Giường đôi</span></div>
+                        <div class="room-hover-action"><span class="btn-room-book">XEM CHI TIẾT</span></div>
+                    </div>
+                    <div class="room-info">
+                        <h4 class="room-title">DELUXE GIA ĐÌNH</h4>
+                        <p class="room-bed-type">Phù hợp gia đình &amp; nhóm bạn 4 người</p>
+                    </div>
+                </a>
+            </div>
+            <div class="col-12 col-sm-6 col-md-4">
+                <a href="tieuchuangiadinh.html" class="room-card">
+                    <div class="room-img-wrapper">
+                        <img src="./img/Phòng tiêu chuẩn gia đình lớn/giadinh.jpg" alt="Phòng Tiêu Chuẩn Gia Đình Lớn">
+                        <div class="room-overlay-bottom"><span><i class="fa-solid fa-expand"></i> 45m² • Rộng rãi</span></div>
+                        <div class="room-hover-action"><span class="btn-room-book">XEM CHI TIẾT</span></div>
+                    </div>
+                    <div class="room-info">
+                        <h4 class="room-title">TIÊU CHUẨN GIA ĐÌNH LỚN</h4>
+                        <p class="room-bed-type">Không gian lớn 45m² • Đầy đủ tiện nghi</p>
+                    </div>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <section class="container my-4 my-md-5 px-3" id="tour-vinh">
+        <div class="text-center mb-4 mb-md-5">
+            <h2 class="fw-bold text-uppercase section-heading" style="letter-spacing: 1px;">Tour Khám Phá Vịnh Lan Hạ</h2>
+            <div style="width: 80px; height: 3px; background-color: #ff8c00; margin: 0 auto;"></div>
+            <p class="text-muted mt-3">Đa dạng lựa chọn tàu tham quan vịnh khởi hành hàng ngày</p>
+        </div>
+        <div class="row g-3 g-md-4">
+            <div class="col-12 col-sm-6 col-lg-3">
+                <a href="tausat.html" class="room-card">
+                    <div class="room-img-wrapper">
+                        <img src="./img/tau sat.jpg" alt="Tour Tàu Sắt 48 Chỗ">
+                        <div class="room-overlay-bottom"><span><i class="fa-solid fa-tag"></i> Từ 400.000đ/vé</span></div>
+                        <div class="room-hover-action"><span class="btn-room-book">CHI TIẾT TOUR</span></div>
+                    </div>
+                    <div class="room-info">
+                        <h4 class="room-title">TOUR TÀU SẮT 48 CHỖ</h4>
+                        <p class="room-bed-type">Tour sáng, chiều hoặc cả ngày</p>
+                    </div>
+                </a>
+            </div>
+            <div class="col-12 col-sm-6 col-lg-3">
+                <a href="tau3sao.html" class="room-card">
+                    <div class="room-img-wrapper">
+                        <img src="./img/11.png" alt="Tour Tàu 3 Sao">
+                        <div class="room-overlay-bottom"><span><i class="fa-solid fa-star"></i> Từ 450.000đ/vé</span></div>
+                        <div class="room-hover-action"><span class="btn-room-book">CHI TIẾT TOUR</span></div>
+                    </div>
+                    <div class="room-info">
+                        <h4 class="room-title">TOUR TÀU 3 SAO</h4>
+                        <p class="room-bed-type">Ăn trưa trên tàu &amp; tiệc trà chiều</p>
+                    </div>
+                </a>
+            </div>
+            <div class="col-12 col-sm-6 col-lg-3">
+                <a href="taucano.html" class="room-card">
+                    <div class="room-img-wrapper">
+                        <img src="./img/tour cano/1.jpg" alt="Tour Cano">
+                        <div class="room-overlay-bottom"><span><i class="fa-solid fa-bolt"></i> 500.000đ/vé</span></div>
+                        <div class="room-hover-action"><span class="btn-room-book">CHI TIẾT TOUR</span></div>
+                    </div>
+                    <div class="room-info">
+                        <h4 class="room-title">TOUR TÀU CANO</h4>
+                        <p class="room-bed-type">3 khung giờ linh hoạt mỗi ngày</p>
+                    </div>
+                </a>
+            </div>
+            <div class="col-12 col-sm-6 col-lg-3">
+                <a href="tauduthuyen.html" class="room-card">
+                    <div class="room-img-wrapper">
+                        <img src="./img/duthuyen/affd6548-48ff-4a32-8fe8-8fc69eb1d36f.jpg" alt="Tour Du Thuyền">
+                        <div class="room-overlay-bottom"><span><i class="fa-solid fa-crown"></i> Từ 500.000đ/vé</span></div>
+                        <div class="room-hover-action"><span class="btn-room-book">CHI TIẾT TOUR</span></div>
+                    </div>
+                    <div class="room-info">
+                        <h4 class="room-title">TOUR DU THUYỀN 99 CHỖ</h4>
+                        <p class="room-bed-type">Cầu trượt phao bơi &amp; bể sục sang trọng</p>
+                    </div>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <div id="tour-uu-dai">
+    <section class="container my-4 my-md-5 px-3">
+        <div class="text-center mb-4">
+            <h2 class="fw-bold text-uppercase section-heading" style="letter-spacing: 1px;">Tour Ưu Đãi 2 Ngày 1 Đêm</h2>
+            <div style="width: 80px; height: 3px; background-color: #ff8c00; margin: 0 auto;"></div>
+        </div>
+        <div class="row g-3 g-md-4">
+            <div class="col-12 col-sm-6 col-md-4">
+                <a href="2ngaycombo1.html" class="room-card">
+                    <div class="room-img-wrapper poster-fit">
+                        <img src="./img/combo2n1d.jpg" alt="Combo 1 2N1Đ">
+                        <div class="room-overlay-bottom"><span><i class="fa-solid fa-user-group"></i> 4 Người trở lên</span></div>
+                        <div class="room-hover-action"><span class="btn-room-book">XEM CHI TIẾT</span></div>
+                    </div>
+                    <div class="room-info">
+                        <h4 class="room-title">COMBO 1: 799K</h4>
+                        <p class="room-bed-type">Phòng + Tour Vịnh nửa ngày + Bữa Tối</p>
+                    </div>
+                </a>
+            </div>
+            <div class="col-12 col-sm-6 col-md-4">
+                <a href="2ngaycombo2.html" class="room-card">
+                    <div class="room-img-wrapper poster-fit">
+                        <img src="./img/combo2n1d.jpg" alt="Combo 2 2N1Đ">
+                        <div class="room-overlay-bottom"><span><i class="fa-solid fa-user-group"></i> 4 Người trở lên</span></div>
+                        <div class="room-hover-action"><span class="btn-room-book">XEM CHI TIẾT</span></div>
+                    </div>
+                    <div class="room-info">
+                        <h4 class="room-title">COMBO 2: 999K</h4>
+                        <p class="room-bed-type">Phòng + Tour Vịnh cả ngày + Bữa Trưa &amp; Bữa Tối</p>
+                    </div>
+                </a>
+            </div>
+            <div class="col-12 col-sm-6 col-md-4">
+                <a href="2ngaycombo3.html" class="room-card">
+                    <div class="room-img-wrapper poster-fit">
+                        <img src="./img/combo2n1d.jpg" alt="Combo 3 2N1Đ">
+                        <div class="room-overlay-bottom"><span><i class="fa-solid fa-user-group"></i> 4 Người trở lên</span></div>
+                        <div class="room-hover-action"><span class="btn-room-book">XEM CHI TIẾT</span></div>
+                    </div>
+                    <div class="room-info">
+                        <h4 class="room-title">COMBO 3: 1.299K</h4>
+                        <p class="room-bed-type">Phòng + Bus Khứ Hồi + Tour Vịnh nửa ngày + Bữa Tối</p>
+                    </div>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <section class="container my-4 my-md-5 px-3">
+        <div class="text-center mb-4">
+            <h2 class="fw-bold text-uppercase section-heading" style="letter-spacing: 1px;">Tour Ưu Đãi 3 Ngày 2 Đêm</h2>
+            <div style="width: 80px; height: 3px; background-color: #ff8c00; margin: 0 auto;"></div>
+        </div>
+        <div class="row g-3 g-md-4">
+            <div class="col-12 col-sm-6 col-md-4">
+                <a href="3ngaycombo1.html" class="room-card">
+                    <div class="room-img-wrapper poster-fit">
+                        <img src="./img/bia3.jpg" alt="Combo 1 3N2Đ">
+                        <div class="room-overlay-bottom"><span><i class="fa-solid fa-user-group"></i> 4 Người trở lên</span></div>
+                        <div class="room-hover-action"><span class="btn-room-book">XEM CHI TIẾT</span></div>
+                    </div>
+                    <div class="room-info">
+                        <h4 class="room-title">COMBO 1: 999K</h4>
+                        <p class="room-bed-type">Phòng + Tour Vịnh nửa ngày + Bữa Tối</p>
+                    </div>
+                </a>
+            </div>
+            <div class="col-12 col-sm-6 col-md-4">
+                <a href="3ngaycombo2.html" class="room-card">
+                    <div class="room-img-wrapper poster-fit">
+                        <img src="./img/bia3.jpg" alt="Combo 2 3N2Đ">
+                        <div class="room-overlay-bottom"><span><i class="fa-solid fa-user-group"></i> 4 Người trở lên</span></div>
+                        <div class="room-hover-action"><span class="btn-room-book">XEM CHI TIẾT</span></div>
+                    </div>
+                    <div class="room-info">
+                        <h4 class="room-title">COMBO 2: 1.199K</h4>
+                        <p class="room-bed-type">Phòng + Tour Vịnh cả ngày + Bữa Trưa &amp; Bữa Tối</p>
+                    </div>
+                </a>
+            </div>
+            <div class="col-12 col-sm-6 col-md-4">
+                <a href="3ngaycombo3.html" class="room-card">
+                    <div class="room-img-wrapper poster-fit">
+                        <img src="./img/bia3.jpg" alt="Combo 3 3N2Đ">
+                        <div class="room-overlay-bottom"><span><i class="fa-solid fa-user-group"></i> 4 Người trở lên</span></div>
+                        <div class="room-hover-action"><span class="btn-room-book">XEM CHI TIẾT</span></div>
+                    </div>
+                    <div class="room-info">
+                        <h4 class="room-title">COMBO 3: 1.499K</h4>
+                        <p class="room-bed-type">Phòng + Bus Khứ Hồi + Tour Vịnh nửa ngày + Bữa Tối</p>
+                    </div>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <div class="container bg-white p-3 p-sm-4 p-md-5 rounded shadow-sm mb-4 mb-md-5">
+        <div class="row align-items-center">
+            <div class="col-md-5 mb-4 mb-md-0">
+                <img src="./img/thuexe/xe1.jpg" class="full-poster-img shadow-sm" alt="Dịch vụ thuê xe Cát Bà">
+            </div>
+            <div class="col-md-7 ps-md-4">
+                <h3 class="fw-bold text-uppercase mb-3 sub-section-heading">Dịch vụ thuê xe tay ga - Xe máy điện VinFast</h3>
+                <div style="width: 80px; height: 3px; background-color: #ff8c00; margin-bottom: 18px;"></div>
+                <p class="mb-1"><strong><i class="fa-solid fa-location-dot text-danger me-2"></i>CS 1:</strong> Số 271 Núi Ngọc - Cát Bà - HP</p>
+                <p class="mb-3"><strong><i class="fa-solid fa-location-dot text-danger me-2"></i>CS 2:</strong> Số 21 Lô 2 - Núi Ngọc - Cát Bà - HP</p>
+                <p class="mb-2">🔥 Đa dạng xe điện 50cc, 70cc, VinFast Feliz 2025 tới xe ga AB, Vision.</p>
+                <p class="mb-2">🔥 Đầy pin đi được 90km, bao gồm mũ bảo hiểm, hỗ trợ đổi xe/pin miễn phí.</p>
+                <p class="mb-4">🔥 Thủ tục nhanh gọn, không cần đặt cọc. Hotline: <strong>0984.854.456</strong> (Mr Hiệp) / <strong>0392.600.321</strong> (Ms Thoa).</p>
+                <a href="thuexe.html" class="btn text-white px-4 py-2 fw-bold" style="background-color: #ff8c00; border-radius: 8px;">
+                    Xem chi tiết <i class="fa-solid fa-arrow-right ms-2"></i>
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <div class="container mb-5 px-3">
+        <div class="row g-3 g-md-4 justify-content-center">
+            <div class="col-12 col-md-6 col-lg-5">
+                <div class="card border-0 shadow-sm rounded-3 h-100 tour-card overflow-hidden">
+                    <div class="service-img-container">
+                        <img src="./img/xe.jpg" class="card-img-top" alt="Xe Bus Hà Nội Cát Bà" style="height: clamp(210px, 24vw, 270px); object-fit: contain; background-color: #f4f6f9;">
+                        <a href="thuexe.html#muc-xe-bus" class="service-overlay">
+                            <span class="btn btn-outline-custom fw-bold px-4 py-2">XEM CHI TIẾT</span>
+                        </a>
+                    </div>
+                    <div class="card-body text-center p-3 p-md-4">
+                        <h5 class="fw-bold text-dark mb-2">XE BUS HÀ NỘI - CÁT BÀ VÀ NGƯỢC LẠI</h5>
+                        <p class="text-muted small mb-0">Hệ thống xe bus chất lượng cao. Lịch trình linh hoạt 320.000đ/chiều.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-12 col-md-6 col-lg-5">
+                <div class="card border-0 shadow-sm rounded-3 h-100 tour-card overflow-hidden">
+                    <div class="service-img-container">
+                        <img src="./img/xeluxxury.png" class="card-img-top" alt="Xe Limousine Luxury Hà Nội Cát Bà" style="height: clamp(210px, 24vw, 270px); object-fit: contain; background-color: #f4f6f9;">
+                        <a href="thuexe.html#muc-xe-bus" class="service-overlay">
+                            <span class="btn btn-outline-custom fw-bold px-4 py-2">XEM CHI TIẾT</span>
+                        </a>
+                    </div>
+                    <div class="card-body text-center p-3 p-md-4">
+                        <h5 class="fw-bold text-dark mb-2">XE BUS LIMOUSINE LUXURY HÀ NỘI - CÁT BÀ</h5>
+                        <p class="text-muted small mb-0">Đón trả tận nơi khu vực Phố cổ Hà Nội &amp; trung tâm Cát Bà 480.000đ/chiều.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    </div>
+
+    <div class="floating-contact-buttons">
+        <div class="dropup" style="position: relative;">
+            <button class="floating-btn btn-phone border-0" type="button" onclick="togglePhoneMenu()" title="Gọi Hotline">
+                <i class="fa-solid fa-phone"></i>
+            </button>
+            <ul id="phoneMenu" class="dropdown-menu dropdown-menu-end mb-2 shadow-lg border-0"
+                style="border-radius: 10px; min-width: 220px; position: absolute; bottom: 100%; right: 0;">
+                <li><h6 class="dropdown-header text-center fw-bold">HOTLINE / ZALO</h6></li>
+                <li><hr class="dropdown-divider"></li>
+                <li>
+                    <a class="dropdown-item py-2 fw-bold text-dark" href="tel:0392600321">
+                        <i class="fa-solid fa-phone-volume text-success me-2"></i> CALL 0392 600 321
+                    </a>
+                </li>
+                <li>
+                    <a class="dropdown-item py-2 fw-bold text-dark" href="tel:0984854456">
+                        <i class="fa-solid fa-phone-volume text-success me-2"></i> CALL 0984 854 456
+                    </a>
+                </li>
+            </ul>
+        </div>
+        <a href="https://www.facebook.com/share/1CfdpHW5iH/?mibextid=wwXIfr" target="_blank" rel="noopener noreferrer"
+            class="floating-btn btn-fb" title="Facebook">
+            <i class="fa-brands fa-facebook-f"></i>
+        </a>
+        <a href="https://www.tiktok.com/@catbaglowhotel?_r=1&_t=ZS-96XWm15Ba6v" target="_blank" rel="noopener noreferrer"
+            class="floating-btn btn-tiktok" title="TikTok">
+            <i class="fa-brands fa-tiktok"></i>
+        </a>
+    </div>
+
+    <button class="chat-toggle-btn" onclick="toggleChat()" aria-label="Mở khung chat hỗ trợ">
+        <i class="fa-solid fa-comment-dots"></i>
+        <span class="chat-unread-badge" id="chatUnreadBadge">0</span>
+    </button>
+
+    <div class="chat-box" id="chatBox">
+        <div class="chat-header">
+            <div class="chat-header-info">
+                <span><i class="fa-solid fa-headset me-2"></i> Hỗ trợ trực tuyến</span>
+                <span class="chat-header-sub">Phản hồi nhanh • Riêng tư 1-1</span>
+            </div>
+            <button class="close-chat" onclick="toggleChat()" aria-label="Đóng khung chat">×</button>
+        </div>
+        <div class="chat-guest-bar" id="chatGuestBar">
+            <input type="text" id="guestNameInput" placeholder="Nhập tên hoặc SĐT của bạn...">
+            <button type="button" onclick="saveGuestName()">Lưu</button>
+        </div>
+        <div class="chat-body" id="chatBody" data-welcome="Chào bạn! Cát Bà Glow có thể giúp gì cho kỳ nghỉ của bạn?">
+            <div class="message bot-message">Chào bạn! Cát Bà Glow có thể giúp gì cho kỳ nghỉ của bạn?</div>
+        </div>
+        <div class="chat-input-area">
+            <input type="text" placeholder="Nhập tin nhắn..." id="chatInput">
+            <button type="button" onclick="sendMessage()" aria-label="Gửi tin nhắn"><i class="fa-solid fa-paper-plane"></i></button>
+        </div>
+    </div>
+
+    <footer class="bg-dark text-white pt-5 pb-4 mt-5">
+        <div class="container text-md-start px-3 px-md-4">
+            <div class="row text-start">
+                <div class="col-md-4 col-lg-4 col-xl-3 mx-auto mb-4">
+                    <h5 class="text-uppercase fw-bold mb-3 mb-md-4 text-warning">CÁT BÀ GLOW</h5>
+                    <p><i class="fa-solid fa-location-dot me-2"></i> Số 271 Núi Ngọc - Cát Bà - Hải Phòng</p>
+                    <p><i class="fa-solid fa-envelope me-2"></i> catbaglow.com</p>
+                    <p><i class="fa-solid fa-phone me-2"></i> Hotline: 0392 600 321 / 0984 854 456</p>
+                </div>
+                <div class="col-md-3 col-lg-2 col-xl-2 mx-auto mb-4">
+                    <h5 class="text-uppercase fw-bold mb-3 mb-md-4 text-warning">Liên kết</h5>
+                    <p><a href="index.html" class="text-white text-decoration-none">Về chúng tôi</a></p>
+                    <p><a href="index.html#phong-nghi" class="text-white text-decoration-none">Phòng &amp; Giá</a></p>
+                    <p><a href="thuexe.html" class="text-white text-decoration-none">Thuê xe &amp; Bus</a></p>
+                </div>
+                <div class="col-md-5 col-lg-4 col-xl-4 mx-auto mb-md-0 mb-4">
+                    <h5 class="text-uppercase fw-bold mb-3 mb-md-4 text-warning">Vị trí</h5>
+                    <div class="rounded overflow-hidden">
+                        <iframe
+                            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3731.815340156947!2d107.0428989112933!3d20.717757980753063!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x314a5d8f99e3a35d%3A0xc395f87b8d4ab6bc!2zMjcxIE7DumkgTmfhu41jLCBDw6F0IELDoCwgQ8OhdCBI4bqjaSwgSOG6o2kgUGjDsm5nLCBWaWV0bmFt!5e0!3m2!1sen!2s!4v1715930000000!5m2!1sen!2s"
+                            width="100%" height="200" style="border:0;" allowfullscreen="" loading="lazy"
+                            referrerpolicy="no-referrer-when-downgrade"></iframe>
+                    </div>
+                </div>
+            </div>
+            <hr class="mb-4">
+            <div class="row align-items-center">
+                <div class="col-12 text-center">
+                    <p class="mb-0 small">© 2026 Cát Bà Glow. Bản quyền đã được bảo hộ.</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script type="module" src="./js/ui-common.js"></script>
+    <script type="module" src="./js/chat-widget.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quản Trị Tin Nhắn Khách Hàng - Cát Bà Glow Hotel</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" />
+    <link rel="stylesheet" href="./css/auth.css">
+</head>
+
+<body class="admin-page">
+    <div id="adminGuardOverlay" class="position-fixed top-0 start-0 w-100 h-100 bg-white d-flex flex-column align-items-center justify-content-center px-3 text-center" style="z-index: 3000;">
+        <div class="spinner-border text-warning mb-3" role="status"></div>
+        <p id="adminGuardStatus" class="text-muted">Đang kiểm tra quyền quản trị viên...</p>
+        <div class="d-flex gap-2 mt-2">
+            <a href="login.html" class="btn btn-sm btn-warning text-white fw-bold">Đăng nhập Admin</a>
+            <a href="index.html" class="btn btn-sm btn-outline-secondary">Về trang chủ</a>
+        </div>
+    </div>
+
+    <nav class="navbar navbar-dark bg-dark px-3 py-2">
+        <div class="container-fluid">
+            <a class="navbar-brand fw-bold fs-6 fs-md-5" href="index.html">
+                <i class="fa-solid fa-headset text-warning me-2"></i> CÁT BÀ GLOW • ADMIN
+            </a>
+            <div class="d-flex align-items-center gap-2 gap-md-3">
+                <span class="text-light small d-none d-md-inline" id="adminNameLabel">Quản trị viên</span>
+                <a href="index.html" class="btn btn-sm btn-outline-light">Xem Web</a>
+                <button type="button" id="adminLogoutBtn" class="btn btn-sm btn-danger">Đăng xuất</button>
+            </div>
+        </div>
+    </nav>
+
+    <div class="admin-wrapper" id="adminWrapper">
+        <aside class="admin-sidebar">
+            <div class="p-3 border-bottom bg-light fw-bold small text-uppercase text-secondary">
+                <i class="fa-solid fa-comments me-2 text-warning"></i> Danh sách khách hàng
+            </div>
+            <div class="session-list" id="sessionList">
+                <div class="p-4 text-center text-muted small">Đang tải hội thoại...</div>
+            </div>
+        </aside>
+
+        <main class="admin-chat-panel">
+            <div class="admin-chat-header">
+                <div class="d-flex align-items-center gap-2">
+                    <button type="button" id="mobileBackSessionsBtn" class="btn btn-sm btn-light border d-md-none">
+                        <i class="fa-solid fa-arrow-left"></i>
+                    </button>
+                    <div>
+                        <div class="fw-bold" id="activeCustomerName">Chọn một hội thoại để bắt đầu</div>
+                        <div class="small text-muted" id="activeCustomerMeta">Tin nhắn khách hàng được phân tách riêng tư 1-1 theo từng phiên</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="admin-messages" id="adminMessages">
+                <div class="text-center text-muted small my-auto">
+                    <i class="fa-regular fa-comment-dots fs-2 mb-2 d-block"></i>
+                    Chọn khách hàng ở cột bên trái để xem và trả lời tin nhắn.
+                </div>
+            </div>
+
+            <div class="admin-reply-bar">
+                <input type="text" id="adminReplyInput" class="form-control" placeholder="Nhập nội dung phản hồi khách hàng..." disabled>
+                <button type="button" id="adminReplyBtn" class="btn btn-orange px-3 px-md-4" disabled>
+                    <i class="fa-solid fa-paper-plane me-1"></i> Gửi
+                </button>
+            </div>
+        </main>
+    </div>
+
+    <script type="module" src="./js/admin.js"></script>
+</body>
+
+</html>
